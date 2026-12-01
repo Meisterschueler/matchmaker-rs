@@ -5,8 +5,8 @@
 //! States are the score onsets plus, with insertions, one state between consecutive onsets.
 //! Each observation (binary pitch vector) is scored with a Bernoulli model against pitch
 //! profiles; the forward algorithm with a Gumbel-shaped transition matrix picks the state.
-//! Its shared forward step follows pymatchmaker 0.5.2's optimized python-hiddenmarkov 0.3.0
-//! path via `hidden_markov::forward_algorithm_step`.
+//! Its shared forward step follows the optimized python-hiddenmarkov path via
+//! `hidden_markov::forward_algorithm_step`.
 //!
 //! ```
 //! use matchmaker_rs::base::OnlineAlignment;

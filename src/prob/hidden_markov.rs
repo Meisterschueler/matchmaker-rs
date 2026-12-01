@@ -4,8 +4,8 @@
 //! Upstream: `hiddenmarkov/__init__.py` (package `python-hiddenmarkov`, not pymatchmaker).
 //!
 //! Transition rows are stored as their band of entries that are not exactly zero (research
-//! R2): skipping exact zeros does not change any product or sum. pymatchmaker 0.5.2 delegates
-//! the HMM forward step to python-hiddenmarkov 0.3.0's optimized implementation; this port
+//! R2): skipping exact zeros does not change any product or sum. pymatchmaker delegates
+//! the HMM forward step to python-hiddenmarkov's optimized implementation; this port
 //! bounds its product to the reached rows and transition columns while preserving the guarded
 //! normalization (`fv /= max(fv.sum(), 1e-6)`).
 //!
